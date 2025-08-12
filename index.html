@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>48-Day Cloud Engineer Roadmap</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="hero">
+      <div class="brand">
+        <div class="brand-badge" aria-hidden="true"></div>
+        <h1>48-Day Cloud Engineer Roadmap</h1>
+      </div>
+      <div class="hero-actions">
+        <button id="expandAll" class="btn">Expand all</button>
+        <button id="collapseAll" class="btn">Collapse all</button>
+        <button id="clearAllChecks" class="btn">Clear checks</button>
+        <button class="btn primary" onclick="window.scrollTo({top:document.body.scrollHeight, behavior:'smooth'})">Jump to Capstone</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="controls"></section>
+
+    <section id="roadmap">
+
+      <h2>Days 1–3: Git & GitHub Basics</h2>
+
+      <details class="day" open>
+        <summary>
+          <span class="day-title">Day 1 – Git Basics: Setup and Local Workflow</span>
+          <label class="right-label">
+            <input type="checkbox" class="day-checkbox" data-id="day-01-complete" />
+            Day complete
+          </label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 <a href="https://www.youtube.com/watch?v=RGOj5yH7evk" target="_blank" rel="noopener">Git and GitHub for Beginners - Crash Course (0:00–30:00)</a></p>
+          <p>🛠 Task: Install Git, initialize repo, add & commit files locally.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 2 – GitHub & Remote Repositories</span>
+          <label class="right-label">
+            <input type="checkbox" class="day-checkbox" data-id="day-02-complete" />
+            Day complete
+          </label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 <a href="https://www.youtube.com/watch?v=RGOj5yH7evk" target="_blank" rel="noopener">Git and GitHub for Beginners - Crash Course (30:00–60:00)</a></p>
+          <p>🛠 Task: Create GitHub account, create repo, push local commits, clone repo.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 3 – Branching & Collaboration</span>
+          <label class="right-label">
+            <input type="checkbox" class="day-checkbox" data-id="day-03-complete" />
+            Day complete
+          </label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 <a href="https://www.youtube.com/watch?v=FyAAIHHClqI" target="_blank" rel="noopener">Git Branching & Merging - Crash Course</a></p>
+          <p>🛠 Task: Create/switch branches, merge, resolve conflicts, create pull request.</p>
+        </div>
+      </details>
+
+      <h2>Days 4–48: 45-Day Cloud Engineer Master Plan</h2>
+
+      <h3>Phase 1: Linux Fundamentals (Days 4–11)</h3>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 4 – Linux Introduction & Setup</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-04-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 <a href="https://www.youtube.com/watch?v=sWbUDq4S6Y8" target="_blank" rel="noopener">Linux for Beginners – freeCodeCamp (0:00–1:20:00)</a></p>
+          <p>🛠 Task: Install Ubuntu VM/WSL2, open terminal, run ls, pwd, cd.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 5 – File System & Permissions</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-05-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 Same video (1:20:00–2:30:00)</p>
+          <p>🛠 Task: Practice cp, mv, rm, chmod, chown.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 6 – Users & Groups</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-06-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 Same video (2:30:00–3:00:00)</p>
+          <p>🛠 Task: Create users, groups, assign permissions.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 7 – Package Management & Services</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-07-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 Same video (3:00:00–4:00:00)</p>
+          <p>🛠 Task: Install Apache, start/stop services with systemctl.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 8 – Networking Basics</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-08-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 Same video (4:00:00–4:40:00)</p>
+          <p>🛠 Task: Check IP (ip addr), test network (ping, curl).</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 9 – Shell Scripting</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-09-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 <a href="https://www.youtube.com/watch?v=v-F3YLd6oMw" target="_blank" rel="noopener">Shell Scripting Crash Course – TechWorld with Nana</a></p>
+          <p>🛠 Task: Create a backup script.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 10 – Process Management & Logs</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-10-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 <a href="https://www.youtube.com/watch?v=RYLH6gIhBwM" target="_blank" rel="noopener">Linux Processes – The Linux Foundation</a></p>
+          <p>🛠 Task: Kill processes, check /var/log.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 11 – Review & Mini Project</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-11-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🛠 Task: Script to install Apache, set homepage, start service.</p>
+        </div>
+      </details>
+
+      <h3>Phase 2: Ansible & IaC (Days 12–16)</h3>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 12 – Ansible Basics</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-12-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 <a href="https://www.youtube.com/watch?v=wgQ3rHFTM4E" target="_blank" rel="noopener">Ansible Full Course – TechWorld with Nana (0:00–50:00)</a></p>
+          <p>🛠 Task: Install Ansible, run first playbook.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 13 – Playbooks & Inventory</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-13-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 Same video (50:00–1:40:00)</p>
+          <p>🛠 Task: Playbook to install Apache on multiple servers.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 14 – Variables & Templates</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-14-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 Same video (1:40:00–2:20:00)</p>
+          <p>🛠 Task: Use Jinja2 templates.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 15 – Roles & Reusability</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-15-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 Same video (2:20:00–end)</p>
+          <p>🛠 Task: Create role for Nginx deployment.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 16 – Mini Project</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-16-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🛠 Task: Automate 2 servers (Apache + MySQL).</p>
+        </div>
+      </details>
+
+      <h3>Phase 3: AWS Core Services (Days 17–30)</h3>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 17 – AWS Overview</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-17-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 <a href="https://www.youtube.com/watch?v=ulprqHHWlng" target="_blank" rel="noopener">AWS Tutorial for Beginners – TechWorld with Nana (0:00–40:00)</a></p>
+          <p>🛠 Task: Create AWS free tier account.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 18 – IAM Users & Policies</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-18-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 Same video (40:00–1:10:00)</p>
+          <p>🛠 Task: Create IAM users/groups/policies.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 19 – EC2 Basics</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-19-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 Same video (1:10:00–1:45:00)</p>
+          <p>🛠 Task: Launch EC2, SSH in.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 20 – EBS & Snapshots</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-20-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 Same video (1:45:00–2:15:00)</p>
+          <p>🛠 Task: Create and attach volume.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 21 – S3 Buckets</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-21-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 Same video (2:15:00–2:50:00)</p>
+          <p>🛠 Task: Create bucket, upload files.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 22 – VPC Basics</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-22-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 Same video (2:50:00–end)</p>
+          <p>🛠 Task: Create custom VPC with subnets.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 23 – Route 53 & DNS</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-23-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 <a href="https://www.youtube.com/watch?v=2LX7wXJwbRQ" target="_blank" rel="noopener">AWS Route 53 Tutorial</a></p>
+          <p>🛠 Task: Link domain to EC2.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 24 – RDS</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-24-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 <a href="https://www.youtube.com/watch?v=KOduAaoTvXY" target="_blank" rel="noopener">AWS RDS Tutorial</a></p>
+          <p>🛠 Task: Create MySQL RDS, connect.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 25 – CloudFormation Basics</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-25-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 <a href="https://www.youtube.com/watch?v=7ewP4nsx8-s" target="_blank" rel="noopener">AWS CloudFormation Tutorial</a></p>
+          <p>🛠 Task: Deploy EC2 + S3 via template.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 26 – Lambda Functions</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-26-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 <a href="https://www.youtube.com/watch?v=eOBq__h4OJ4" target="_blank" rel="noopener">AWS Lambda Tutorial</a></p>
+          <p>🛠 Task: Write Lambda to process S3 uploads.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 27 – CloudWatch & Monitoring</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-27-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 <a href="https://www.youtube.com/watch?v=yehyhxb19n0" target="_blank" rel="noopener">AWS CloudWatch Tutorial</a></p>
+          <p>🛠 Task: Create CPU alarm.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 28 – AWS Security Best Practices</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-28-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 <a href="https://www.youtube.com/watch?v=fN1b4LfFbhw" target="_blank" rel="noopener">AWS Security Best Practices</a></p>
+          <p>🛠 Task: Enable MFA, rotate keys.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 29 – Mini Project</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-29-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🛠 Task: Deploy 3-tier app (EC2 + RDS + S3 + CloudFront).</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 30 – AWS Review & Practice</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-30-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🛠 Task: Practice AWS Free Tier projects.</p>
+        </div>
+      </details>
+
+      <h3>Phase 4: CI/CD, Docker & Kubernetes (Days 31–43)</h3>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 31 – Git & GitHub Basics (Review from Days 1–3 or deep dive)</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-31-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 <a href="https://www.youtube.com/watch?v=RGOj5yH7evk" target="_blank" rel="noopener">Git & GitHub Crash Course</a></p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 32 – Jenkins Basics</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-32-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 <a href="https://www.youtube.com/watch?v=6YZvp2GwT0A" target="_blank" rel="noopener">Jenkins Full Course (0:00–1:00:00)</a></p>
+          <p>🛠 Task: Install Jenkins on EC2.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 33 – Jenkins Pipelines</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-33-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 Same video (1:00:00–end)</p>
+          <p>🛠 Task: Build CI/CD pipeline for Node.js.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 34 – Docker Basics</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-34-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 <a href="https://www.youtube.com/watch?v=3c-iBn73dDE" target="_blank" rel="noopener">Docker Full Course – freeCodeCamp (0:00–1:20:00)</a></p>
+          <p>🛠 Task: Containerize an app.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 35 – Docker Compose</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-35-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 Same video (1:20:00–end)</p>
+          <p>🛠 Task: Run multi-container app.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 36 – Kubernetes Basics</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-36-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 <a href="https://www.youtube.com/watch?v=X48VuDVv0do" target="_blank" rel="noopener">Kubernetes Crash Course – TechWorld with Nana (0:00–50:00)</a></p>
+          <p>🛠 Task: Deploy pod on Minikube.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 37 – Kubernetes Services & Deployments</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-37-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 Same video (50:00–end)</p>
+          <p>🛠 Task: Create deployment + service.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 38 – GKE on Google Cloud</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-38-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 <a href="https://www.youtube.com/watch?v=j2W0yq3Qacg" target="_blank" rel="noopener">GKE Tutorial</a></p>
+          <p>🛠 Task: Deploy app on GKE.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 39 – Mini Project</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-39-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🛠 Task: Deploy full-stack app with Docker + K8s + CI/CD.</p>
+        </div>
+      </details>
+
+      <h3>Phase 5: Security, Testing & Monitoring (Days 44–48)</h3>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 40 – API Security Basics</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-40-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 <a href="https://www.youtube.com/watch?v=I3fku9S2d9o" target="_blank" rel="noopener">API Security Best Practices</a></p>
+          <p>🛠 Task: Secure API with API keys.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 41 – Automated Testing Basics</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-41-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 <a href="https://www.youtube.com/watch?v=bpJHf4eM-gE" target="_blank" rel="noopener">Selenium + Pytest</a></p>
+          <p>🛠 Task: Write a test for web app.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 42 – Load Testing</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-42-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 <a href="https://www.youtube.com/watch?v=I13E_Dm4M0g" target="_blank" rel="noopener">JMeter Tutorial</a></p>
+          <p>🛠 Task: Test app with 100 users.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 43 – Logging & Monitoring</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-43-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🎥 <a href="https://www.youtube.com/watch?v=h4Sl21AKiDg" target="_blank" rel="noopener">Prometheus + Grafana Tutorial</a></p>
+          <p>🛠 Task: Monitor EC2 metrics.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary>
+          <span class="day-title">Day 44 – Final Capstone Project</span>
+          <label class="right-label"><input type="checkbox" class="day-checkbox" data-id="day-44-complete" /> Day complete</label>
+        </summary>
+        <div class="day-content">
+          <p>🛠 Task: Deploy secure, monitored, CI/CD-enabled web app on AWS.</p>
+        </div>
+      </details>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Shared completion is saved in the cloud so everyone sees the same checkmarks.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
